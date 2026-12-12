@@ -1,4 +1,5 @@
 fecha,valor,idVariable,variable
+2026-12-09,49321.0,1,reservas_internacionales
 2026-12-04,49259.0,1,reservas_internacionales
 2026-12-03,49167.0,1,reservas_internacionales
 2026-12-02,48805.0,1,reservas_internacionales
@@ -1678,6 +1679,7 @@ fecha,valor,idVariable,variable
 2020-01-06,44904.0,1,reservas_internacionales
 2020-01-03,44872.0,1,reservas_internacionales
 2020-01-02,44839.0,1,reservas_internacionales
+2026-12-11,1629.1393,5,tc_mayorista
 2026-12-10,1628.0915,5,tc_mayorista
 2026-12-09,1624.4364,5,tc_mayorista
 2026-12-04,1619.0835,5,tc_mayorista
@@ -3359,6 +3361,7 @@ fecha,valor,idVariable,variable
 2020-01-06,59.819,5,tc_mayorista
 2020-01-03,59.8335,5,tc_mayorista
 2020-01-02,59.8518,5,tc_mayorista
+2026-12-09,50030927.0,15,base_monetaria
 2026-12-04,51934779.0,15,base_monetaria
 2026-12-03,49377237.0,15,base_monetaria
 2026-12-02,48644383.0,15,base_monetaria
@@ -5120,12 +5123,13 @@ fecha,valor,idVariable,variable
 2020-03-31,3.3,27,inflacion_mensual
 2020-02-29,2.0,27,inflacion_mensual
 2020-01-31,2.3,27,inflacion_mensual
-2026-12-03,100320378.0,109,m2
+2026-12-04,100358929.0,109,m2
+2026-12-03,100333222.0,109,m2
 2026-12-02,100487678.0,109,m2
-2026-12-01,101170929.0,109,m2
-2026-11-30,103302860.0,109,m2
+2026-12-01,101163038.0,109,m2
+2026-11-30,103302886.0,109,m2
 2026-11-27,100808006.0,109,m2
-2026-11-26,99898519.0,109,m2
+2026-11-26,99890006.0,109,m2
 2026-11-25,98976187.0,109,m2
 2026-11-24,97220851.0,109,m2
 2026-11-20,95588059.0,109,m2
